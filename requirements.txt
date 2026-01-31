@@ -1,0 +1,10 @@
+joblib
+librosa
+matplotlib==3.10.8
+numpy
+Pillow
+plotly==6.5.0
+scikit-learn
+scipy
+soundfile
+streamlit==1.52.0
