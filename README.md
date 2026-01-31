@@ -9,7 +9,7 @@
 
 ---
 
-> ### 🔴 [CLICK HERE FOR LIVE DEMO](https://fraud-detection-benchmark-cs.streamlit.app)
+> ### 🔴 [CLICK HERE FOR LIVE DEMO](https://gui-based-audio-analysis-and-speaker-identification-system-cs.streamlit.app)
 > *Experience the real-time fraud detection simulation directly in your browser without installation.*
 
 ---
